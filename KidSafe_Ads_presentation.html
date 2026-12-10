@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="KidSafe Ads : une solution intelligente pour identifier les publicités potentiellement inadaptées aux enfants et favoriser un environnement publicitaire numérique plus sûr.">
+<title>KidSafe Ads — La publicité numérique adaptée aux enfants</title>
+<style>
+:root{--navy:#30204f;--blue:#7652d6;--cyan:#38b8a5;--mint:#e5f7f2;--ink:#352f45;--muted:#777187;--paper:#fbf8ff;--white:#fff;--line:#eee7f5;--gold:#ffbd8a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;font-size:1.35rem;letter-spacing:-.6px;color:var(--navy)}.brand span{color:var(--blue)}
+.navlinks{display:flex;gap:20px;align-items:center;font-size:.88rem;color:#536078}.navlinks a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:white;padding:11px 18px;border-radius:12px;font-weight:700;box-shadow:0 8px 20px #3157d526}.btn:hover{transform:translateY(-1px);background:#5f3fbd}
+.hero{padding:76px 0 68px;background:radial-gradient(circle at 85% 15%,#ffe2d8 0,transparent 30%),radial-gradient(circle at 12% 8%,#e9e0ff 0,transparent 28%),linear-gradient(135deg,#fffaf7,#f3efff)}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;background:#eee8ff;color:var(--blue);padding:7px 12px;border-radius:30px;font-size:.78rem;font-weight:800;letter-spacing:.4px;text-transform:uppercase}
+h1{font-size:clamp(2.5rem,5vw,4.4rem);line-height:1.06;letter-spacing:-2px;color:var(--navy);margin:20px 0}h1 span{color:#e87962}.lead{font-size:1.13rem;color:#5c6880;max-width:620px}.hero-actions{display:flex;gap:13px;align-items:center;flex-wrap:wrap;margin-top:27px}.subtle{color:var(--muted);font-size:.9rem}
+.visual{background:white;border:1px solid #e7edf7;border-radius:28px;padding:25px;box-shadow:0 24px 65px #4a326018;position:relative}.visual-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-weight:800;color:var(--navy)}.dot{width:9px;height:9px;border-radius:50%;background:#39bd91;display:inline-block;margin-right:7px}.ad-card{border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0}.ad-label{font-size:.72rem;color:var(--muted);font-weight:800;text-transform:uppercase}.ad-title{font-weight:800;color:var(--navy);margin:4px 0}.status{display:inline-block;border-radius:30px;padding:5px 10px;font-size:.75rem;font-weight:800;background:#fff0e6;color:#a64d22}.status.safe{background:#e2f7ef;color:#16734f}.scan{height:8px;border-radius:20px;background:#edf0f7;overflow:hidden;margin-top:13px}.scan span{display:block;width:82%;height:100%;background:linear-gradient(90deg,var(--blue),#ee8a72);border-radius:20px}
+section{padding:74px 0}.section-head{max-width:720px;margin-bottom:34px}.kicker{color:var(--blue);font-size:.78rem;text-transform:uppercase;letter-spacing:1px;font-weight:850}.section-head h2{font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.15;color:var(--navy);letter-spacing:-1px;margin:9px 0 12px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 8px 24px #4a32600a}.icon{width:42px;height:42px;border-radius:13px;background:#eee8ff;color:var(--blue);display:grid;place-items:center;font-size:1.2rem;font-weight:900}.card h3{margin:14px 0 7px;color:var(--navy);font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+.problem{background:white}.two{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:25px}.panel h3{margin-top:0;color:var(--navy)}.clean-list{padding-left:20px;color:var(--muted)}.clean-list li{margin:8px 0}
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.step{display:grid;grid-template-columns:48px 1fr;gap:15px;background:white;border:1px solid var(--line);border-radius:18px;padding:22px}.num{width:42px;height:42px;border-radius:14px;background:var(--navy);color:white;display:grid;place-items:center;font-weight:900}.step h3{margin:0 0 6px;color:var(--navy);font-size:1.06rem}.step p{margin:0;color:var(--muted);font-size:.93rem}.step small{display:block;color:var(--blue);font-weight:800;margin-bottom:4px}
+.workflow{background:var(--navy);color:white}.workflow .section-head h2{color:white}.workflow .section-head p{color:#c4cde0}.flow{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap}.flowbox{flex:1;min-width:145px;background:#ffffff12;border:1px solid #ffffff28;border-radius:15px;padding:17px;text-align:center}.flowbox b{display:block;margin-bottom:5px}.arrow{align-self:center;color:var(--cyan);font-size:1.4rem}
+.ethics{background:#f4efff}.ethics .card{border-color:#dcefeb}.ethics .icon{background:var(--mint);color:#167c69}
+.scenario{background:white}.scenario-box{background:linear-gradient(120deg,#f0eaff,#fff0e8);border:1px solid #e0e8f6;border-radius:22px;padding:28px}.scenario-box h3{color:var(--navy);margin-top:0}.scenario ol{padding-left:22px;color:#5d6980}.scenario li{padding:5px 0}
+footer{background:#24183d;color:#c8d1e2;padding:35px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-row strong{color:white}.note{font-size:.82rem;color:#aab6cb;max-width:650px;margin-top:12px}
+@media(max-width:800px){.hero-grid,.two{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.navlinks{display:none}.steps{grid-template-columns:1fr}.hero{padding-top:55px}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}section{padding:55px 0}nav{height:65px}.visual{padding:17px}}
+</style>
+
+<style>
+.checklist { padding: 76px 0; background: var(--cream, #fff8f1); }
+.checklist-box { max-width: 900px; margin: 0 auto; padding: 28px; border-radius: 22px; background: #fff; box-shadow: 0 12px 35px rgba(65, 35, 75, .09); border: 1px solid rgba(105, 65, 125, .13); }
+.checklist-box label { display: flex; align-items: flex-start; gap: 14px; padding: 15px 4px; color: var(--navy, #392448); line-height: 1.55; border-bottom: 1px solid rgba(105, 65, 125, .12); cursor: pointer; }
+.checklist-box label:last-child { border-bottom: 0; }
+.checklist-box input { width: 18px; height: 18px; margin-top: 3px; accent-color: #8b579e; flex: 0 0 auto; }
+</style>
+
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#accueil">KidSafe <span>Ads</span></a>
+<div class="navlinks"><a href="#projet">Le projet</a><a href="#fonctionnalites">Fonctionnalités</a><a href="#etapes">Les 7 étapes</a><a href="#ethique">Éthique</a></div>
+<a class="btn" href="#etapes">Découvrir le projet</a>
+</nav></div></header>
+
+<main>
+<section class="hero" id="accueil"><div class="wrap hero-grid">
+<div><div class="eyebrow">✦ Publicité numérique · Protection de l’enfance</div>
+<h1>Une publicité plus sûre pour <span>les enfants.</span></h1>
+<p class="lead">KidSafe Ads est un concept de plateforme intelligente qui aide à repérer les publicités numériques potentiellement inadaptées aux enfants, à expliquer les risques détectés et à faciliter leur vérification par un adulte.</p>
+<div class="hero-actions"><a class="btn" href="#projet">Explorer la solution</a><span class="subtle">Prévention · Transparence · Responsabilité</span></div>
+</div>
+<div class="visual" aria-label="Exemple illustratif d'analyse d'une publicité">
+<div class="visual-top"><span>KidSafe Ads · Analyse</span><span class="subtle"><i class="dot"></i>Démo conceptuelle</span></div>
+<div class="ad-card"><div class="ad-label">Publicité analysée</div><div class="ad-title">Annonce vidéo — Exemple fictif</div><p class="subtle">Texte, visuel et message promotionnel soumis à une vérification.</p><span class="status">Vérification recommandée</span><div class="scan"><span></span></div></div>
+<div class="ad-card"><div class="ad-label">Rapport préliminaire</div><div class="ad-title">Points à examiner</div><p class="subtle">Langage promotionnel · Promesse commerciale · Adéquation à l’âge</p><span class="status safe">Décision finale : contrôle humain</span></div>
+<p class="subtle">Illustration de fonctionnement : aucun résultat réel n’est produit sur cette page.</p>
+</div>
+</div></section>
+
+<section class="problem" id="projet"><div class="wrap">
+<div class="section-head"><div class="kicker">Présentation du projet</div><h2>Comprendre le besoin avant de proposer la technologie.</h2><p>Les enfants peuvent être exposés à des publicités conçues pour un public plus âgé, à des messages trompeurs ou à des incitations commerciales difficiles à comprendre.</p></div>
+<div class="two">
+<div class="panel"><h3>La problématique</h3><p>Les parents et les responsables éducatifs ne disposent pas toujours d’un moyen simple pour évaluer rapidement si une publicité numérique est adaptée à l’âge d’un enfant. Les formats publicitaires sont nombreux et les messages peuvent être difficiles à interpréter.</p></div>
+<div class="panel"><h3>La solution proposée</h3><p>KidSafe Ads propose une analyse préliminaire des contenus publicitaires à partir de critères explicites. La plateforme signale les éléments qui méritent une attention particulière et laisse la décision finale à un adulte ou à un modérateur compétent.</p></div>
+</div>
+</div></section>
+
+<section id="fonctionnalites"><div class="wrap">
+<div class="section-head"><div class="kicker">Valeur ajoutée</div><h2>Trois fonctionnalités principales</h2><p>Une solution conçue pour assister la vigilance des adultes, sans remplacer leur jugement.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">01</div><h3>Analyse du contenu publicitaire</h3><p>Examiner le texte et, si disponible et autorisé, les éléments visuels d’une publicité afin de repérer des signaux potentiellement inadaptés.</p></article>
+<article class="card"><div class="icon">02</div><h3>Classification et explication</h3><p>Classer les contenus selon des critères d’âge et expliquer clairement les éléments ayant déclenché une alerte.</p></article>
+<article class="card"><div class="icon">03</div><h3>Signalement et vérification</h3><p>Permettre à un parent ou à un modérateur de consulter le rapport, de signaler un contenu et de confirmer ou corriger l’évaluation.</p></article>
+</div>
+</div></section>
+
+<section id="etapes" class="problem"><div class="wrap">
+<div class="section-head"><div class="kicker">De l’idéation à la conception</div><h2>Les 7 étapes du projet</h2><p>La démarche suit les étapes du cours : du problème initial jusqu’aux contraintes et à la responsabilité.</p></div>
+<div class="steps">
+<article class="step"><div class="num">1</div><div><small>ÉTAPE 1</small><h3>Du problème à l’idée</h3><p><b>Problème :</b> difficulté à identifier les publicités potentiellement inadaptées aux enfants. <b>Cible :</b> parents, éducateurs et organismes de protection de l’enfance. <b>Solution :</b> une plateforme d’analyse et de signalement assistée par IA. <b>Nom :</b> KidSafe Ads.</p></div></article>
+<article class="step"><div class="num">2</div><div><small>ÉTAPE 2</small><h3>Fonctionnalités et originalité</h3><p><b>Fonctionnalités :</b> analyse du contenu, classification avec explication, signalement et vérification humaine. <b>Originalité :</b> ne pas donner seulement une étiquette « sûr / dangereux », mais expliquer les indices détectés et permettre une révision humaine.</p></div></article>
+<article class="step"><div class="num">3</div><div><small>ÉTAPE 3</small><h3>Choisir l’approche IA</h3><p><b>Approche proposée : combinaison Agent IA + RAG.</b> L’agent organise l’analyse et produit un rapport préliminaire. Le RAG consulte une base documentaire vérifiée contenant les critères de classification, les règles applicables et les recommandations adaptées à l’âge. L’IA ne prend pas seule la décision finale.</p></div></article>
+<article class="step"><div class="num">4</div><div><small>ÉTAPE 4</small><h3>Données, connaissances et outils</h3><p><b>Données :</b> textes et visuels publicitaires fournis ou accessibles avec autorisation, tranche d’âge visée et signalements. <b>Sources :</b> référentiels de protection de l’enfance, règles publicitaires et documentation validée par des spécialistes. <b>Outils :</b> modèle IA d’analyse de texte et d’image, base documentaire RAG et interface de modération. Aucune collecte inutile de données sur les enfants.</p></div></article>
+<article class="step"><div class="num">5</div><div><small>ÉTAPE 5</small><h3>Schéma de fonctionnement</h3><p>Un utilisateur soumet une publicité autorisée → le système extrait les éléments utiles → l’agent IA analyse le contenu → le RAG compare les éléments aux critères documentés → la plateforme génère une explication et un niveau d’attention → un adulte ou modérateur vérifie le résultat.</p></div></article>
+<article class="step"><div class="num">6</div><div><small>ÉTAPE 6</small><h3>Scénario concret d’utilisation</h3><p>Un parent remarque une publicité vidéo susceptible de viser des enfants. Il la soumet à KidSafe Ads. Le système repère une promesse commerciale exagérée et un message insistant. Il explique pourquoi ces éléments demandent une vérification. Le parent consulte le rapport et décide de signaler la publicité ou de ne pas la retenir.</p></div></article>
+<article class="step"><div class="num">7</div><div><small>ÉTAPE 7</small><h3>Contraintes et responsabilité</h3><p><b>Contrainte technique :</b> l’IA peut mal interpréter l’humour, le contexte ou les images. <b>Mesure :</b> tests réguliers, seuils prudents et validation humaine. <b>Enjeu éthique :</b> protéger les enfants sans surveiller leur comportement. <b>Mesure :</b> minimisation des données, sécurité, transparence, absence de profilage publicitaire des enfants et possibilité de contester une alerte.</p></div></article>
+</div>
+</div></section>
+
+<section class="workflow"><div class="wrap">
+<div class="section-head"><div class="kicker" style="color:#8ee7e1">Parcours de vérification</div><h2>Comment fonctionne KidSafe Ads ?</h2><p>Un processus d’assistance à la décision, avec une intervention humaine avant toute conclusion importante.</p></div>
+<div class="flow">
+<div class="flowbox"><b>1. Soumission</b><span class="subtle">Publicité autorisée</span></div><div class="arrow">→</div>
+<div class="flowbox"><b>2. Analyse IA</b><span class="subtle">Texte et visuel</span></div><div class="arrow">→</div>
+<div class="flowbox"><b>3. Vérification RAG</b><span class="subtle">Critères documentés</span></div><div class="arrow">→</div>
+<div class="flowbox"><b>4. Rapport</b><span class="subtle">Indices et explications</span></div><div class="arrow">→</div>
+<div class="flowbox"><b>5. Validation humaine</b><span class="subtle">Décision responsable</span></div>
+</div>
+</div></section>
+
+<section class="ethics" id="ethique"><div class="wrap">
+<div class="section-head"><div class="kicker">Engagement éthique</div><h2>La protection des enfants passe avant l’automatisation.</h2><p>L’intelligence artificielle peut aider à repérer des risques, mais elle peut se tromper. KidSafe Ads doit donc être transparent sur ses limites et protéger les personnes concernées.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">🔒</div><h3>Vie privée</h3><p>Ne pas collecter les données personnelles des enfants ni créer de profils individuels. Limiter la conservation des contenus soumis.</p></article>
+<article class="card"><div class="icon">✓</div><h3>Contrôle humain</h3><p>Une alerte est une indication, pas un verdict. Les décisions importantes nécessitent une vérification humaine.</p></article>
+<article class="card"><div class="icon">i</div><h3>Transparence</h3><p>Expliquer les critères utilisés, signaler les incertitudes et permettre de contester ou corriger une classification.</p></article>
+</div>
+</div></section>
+
+<section class="scenario"><div class="wrap two">
+<div><div class="kicker">Exemple d’application</div><h2 style="color:var(--navy);font-size:2.2rem;line-height:1.15">Un parent veut vérifier une publicité.</h2><p class="subtle">Le service l’aide à comprendre les éléments à examiner, sans prétendre garantir une protection absolue contre toutes les publicités inadaptées.</p></div>
+<div class="scenario-box"><h3>Scénario en pratique</h3><ol><li>Le parent soumet une publicité obtenue dans un cadre autorisé.</li><li>KidSafe Ads analyse le texte et les éléments visuels disponibles.</li><li>L’IA signale les indices qui peuvent être inadaptés à une tranche d’âge.</li><li>Le rapport explique les raisons de l’alerte et les limites de l’analyse.</li><li>Le parent ou le modérateur examine le résultat et choisit la suite à donner.</li></ol></div>
+</div></section>
+
+<section class="checklist" id="checklist">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Vérification finale</div>
+      <h2>Checklist finale</h2>
+      <p>Les points à vérifier avant de présenter le projet KidSafe Ads.</p>
+    </div>
+    <div class="checklist-box">
+      <label><input type="checkbox"> Ai-je identifié un problème, une cible et une solution clairement nommée ?</label>
+      <label><input type="checkbox"> Ai-je défini trois fonctionnalités et une valeur ajoutée ?</label>
+      <label><input type="checkbox"> Mon approche IA est-elle adaptée et justifiée ?</label>
+      <label><input type="checkbox"> Mes données, sources et outils sont-ils identifiés ?</label>
+      <label><input type="checkbox"> Mon schéma montre-t-il les entrées, les rôles, les interactions et le résultat ?</label>
+      <label><input type="checkbox"> Mon scénario illustre-t-il concrètement ce fonctionnement ?</label>
+      <label><input type="checkbox"> Ai-je proposé des mesures face à une contrainte et à un enjeu éthique ?</label>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap footer-row"><div><strong>KidSafe Ads</strong><div>Pour un environnement publicitaire numérique plus adapté aux enfants.</div></div><div class="subtle">Projet académique · Marketing Digital & Intelligence Artificielle</div></div><div class="wrap note">Note : KidSafe Ads est présenté ici comme un concept de projet. Les analyses, la détection et les signalements décrits nécessitent un développement, des tests, des sources fiables et une validation par des personnes compétentes avant toute utilisation réelle.</div></footer>
+</body></html>
